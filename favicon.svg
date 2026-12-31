@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 200 200" width="200" height="200"><defs><path id="fjet" d="M50 6 C54 6 56 13 56 20 V40 L94 61 V69 L56 58 V80 L69 88 V95 L50 90 L31 95 V88 L44 80 V58 L6 69 V61 L44 40 V20 C44 13 46 6 50 6 Z"/>
+<linearGradient id="fbg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#0A4A31"/><stop offset="1" stop-color="#0F6B45"/></linearGradient>
+<linearGradient id="ftrail" gradientUnits="userSpaceOnUse" x1="26" y1="174" x2="150" y2="58"><stop offset="0" stop-color="#3DDC84" stop-opacity="0.15"/><stop offset="1" stop-color="#3DDC84"/></linearGradient>
+<linearGradient id="fghost" gradientUnits="userSpaceOnUse" x1="40" y1="178" x2="140" y2="104"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity="0.35"/></linearGradient></defs><rect x="10" y="10" width="180" height="180" rx="28" fill="url(#fbg)"/>
+<path d="M30 174 Q 72 100 138 64 L147 80 Q 84 112 30 174 Z" fill="url(#ftrail)"/>
+<use href="#fjet" xlink:href="#fjet" fill="#fff" transform="translate(150 58) rotate(62) scale(0.72) translate(-50 -50)"/></svg>
